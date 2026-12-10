@@ -35,8 +35,8 @@ I create gaming and modding content under **@truecarbide**.
 ## 📊 GitHub Stats
 
 <p align="center">
-![ejangnurjaman's GitHub Stats](https://readme-stats-github.pages.dev/api?username=ejangnurjaman&theme=dark)
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejangnurjaman&layout=compact&theme=transparent&title_color=87CEEB&text_color=87CEEB&hide_border=true" alt="Top Languages" />
+  <img src="https://readme-stats-github.pages.dev/api?username=ejangnurjaman&theme=dark" alt="Stats" />
+  <img src="https://readme-stats-github.pages.dev/top-langs?username=ejangnurjaman&theme=dark" alt="Top Languages" />
 </p>
 
 ## 🤝 Connect
