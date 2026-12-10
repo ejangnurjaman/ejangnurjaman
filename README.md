@@ -36,7 +36,7 @@ I create gaming and modding content under **@truecarbide**.
 
 <p align="center">
   <img src="https://readme-stats-github.pages.dev/api?username=ejangnurjaman&theme=dark" alt="Stats" />
-  <img src="https://readme-stats-github.pages.dev/top-langs?username=ejangnurjaman&theme=dark" alt="Top Languages" />
+  <img src="https://readme-stats-github.pages.dev/api/top-langs?username=ejangnurjaman&theme=dark" alt="Top Languages" />
 </p>
 
 ## 🤝 Connect
