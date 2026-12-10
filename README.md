@@ -31,7 +31,9 @@ I create modded gaming experiences, explore Linux systems, build for the web and
 I create gaming and modding content under **@truecarbide**.
 
 <p align="center">
+  
 [![YouTube](https://img.shields.io/badge/YouTube-@truecarbide-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@truecarbide)
+
 </p>
 
 ## 📊 GitHub Stats
